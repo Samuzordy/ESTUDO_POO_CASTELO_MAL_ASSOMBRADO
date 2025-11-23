@@ -1,0 +1,29 @@
+{
+  "name": "castelo-assombrado",
+  "version": "2.0.0",
+  "description": "Jogo de adventure - Mistério do Castelo Assombrado - Fase 2 Completa",
+  "main": "indexCastelo.js",
+  "type": "module",
+  "scripts": {
+    "start": "node indexCastelo.js",
+    "dev": "node --watch indexCastelo.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "adventure",
+    "jogo",
+    "poo",
+    "javascript",
+    "castelo",
+    "rpg"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "bycontract": "^1.0.4",
+    "prompt-sync": "^4.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
